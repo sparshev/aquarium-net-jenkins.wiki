@@ -1,10 +1,10 @@
-Aquarium Net Jenkins - is a plugin for Jenkins CI to get and use the resources from [Aquarium](https://github.com/adobe/aquarium-fish/wiki/Aquarium) Cluster.
+Aquarium Net Jenkins - is a plugin for Jenkins CI to get and use the resources from [Aquarium](https://github.com/sparshev/aquarium-fish/wiki/Aquarium) Cluster.
 
 > CO: Net will allow you to catch the fish and release it after that
 
-The plugin is a Cloud extension and following the dynamic model of "one workload - one agent". When the build was started the plugin requests Cluster to allocate the agent, which is using the sent metadata (like agent secret, jenkins url...) to run the JNLP agent - check the [processes](https://github.com/adobe/aquarium-fish/wiki/Aquarium:-Internal-Processes) to find more info.
+The plugin is a Cloud extension and following the dynamic model of "one workload - one agent". When the build was started the plugin requests Cluster to allocate the agent, which is using the sent metadata (like agent secret, jenkins url...) to run the JNLP agent - check the [processes](https://github.com/sparshev/aquarium-fish/wiki/Aquarium:-Internal-Processes) to find more info.
 
-Examples of the CI images are stored in [Aquarium Bait](https://github.com/adobe/aquarium-bait) repository and uses JNLP to connect back to Jenkins server.
+Examples of the CI images are stored in [Aquarium Bait](https://github.com/sparshev/aquarium-bait) repository and uses JNLP to connect back to Jenkins server.
 
 Configuration is simple:
 
